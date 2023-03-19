@@ -37,7 +37,7 @@ Execute the following commands from your bench directory (e.g. `frappe-bench`):
 ```
 cd apps/health
 cd ../..
-bench switch-to-branch [branch-name] health # version-14 as [branch-name] if you wish to switch to stable
+bench switch-to-branch version-14 health # version-14-hotfix if you wish to switch to the hotfix branch
 ```
 
 And then proceed with the migration with 
@@ -45,8 +45,6 @@ And then proceed with the migration with
 `bench --site [sitename] migrate`
 or 
 `bench update`
-
-If you want to use `version-14-hotfix` replace `version-14` with `version-14-hotfix` in the above set of commands.
 
 ### For Frappe Cloud Users
 
