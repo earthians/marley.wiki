@@ -35,8 +35,6 @@ In order to continue the convention of introducing breaking changes in `develop`
 Execute the following commands from your bench directory (e.g. `frappe-bench`):
 
 ```
-cd apps/health
-cd ../..
 bench switch-to-branch version-14 health # version-14-hotfix if you wish to switch to the hotfix branch
 ```
 
