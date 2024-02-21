@@ -4,7 +4,7 @@ In a Patient Encounter, if any procedures, investigations, or therapy are prescr
 
 ### How does this change affect you?
 
-Previously service orders were maintained inside the child table in Patient Encounter and from version-15 onwards for this purpose a separate doc Service Request is introduced
+Previously service orders were maintained inside the child table in Patient Encounter and from version-15 onwards for this purpose a separate doc, Service Request is introduced
 
 Similarly Medication handling has been moved to Medication Request from Drug Prescription child table of Patient Encounter
 
@@ -17,7 +17,7 @@ Note: Medication won't temporarily affect the normal flow of Drug Prescriptions,
 
 To bill an Appointment order, the visit_charge_item and amount are fetched in the following order:
 
-1. First, as configured in Healthcare Practitioner master (you’ll need to set the charges if you're setting an billing Item at this level)
+1. First, as configured in Healthcare Practitioner master (you’ll need to set the charges if you're setting a billing Item at this level)
 2. Then, in Appointment Type master based on Medical Department
 3. Finally, from the Healthcare Settings (billing Item only)
 
