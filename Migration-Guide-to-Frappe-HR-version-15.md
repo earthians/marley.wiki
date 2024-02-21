@@ -1,5 +1,3 @@
-# Migration Guide to Frappe Health version 15
-
 ## Service/Medication Request
 
 In a Patient Encounter, if any procedures, investigations, or therapy are prescribed, upon submission of the encounter, Service Requests will be created based on the prescriptions.
